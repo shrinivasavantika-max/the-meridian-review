@@ -1,0 +1,15 @@
+.sitebar { display: flex; align-items: stretch; gap: 28px; height: 44px; padding-inline: var(--gut); background: #1c1c1c; color: #c4c4c4; font-size: 15px; view-transition-name: sitebar; position: relative; z-index: 30; }
+.sitebar a { text-decoration: none; display: flex; align-items: center; white-space: nowrap; }
+.sitebar-name { font-family: var(--serif); font-size: 18px; font-weight: 500; letter-spacing: -.01em; color: #fff; padding-top: 8px; }
+.sitebar-tabs { display: flex; align-items: flex-end; gap: 2px; }
+.sitebar-tabs a { height: 36px; padding-inline: 18px; border-radius: 6px 6px 0 0; transition: background .2s, color .2s; }
+.sitebar-tabs a:hover { background: #2c2c2c; color: #fff; }
+.sitebar-tabs a[aria-current] { background: var(--black); color: #fff; font-weight: 550; }
+.sitebar a:focus-visible { outline-offset: -4px; }
+@media (max-width: 640px) { .sitebar-name { display: none; } .sitebar-tabs a { padding-inline: 13px; } }
+
+/* Moving between tabs: the project card grows into the project, and shrinks back. */
+@view-transition { navigation: auto; }
+::view-transition-group(.project) { animation-duration: .5s; animation-timing-function: cubic-bezier(.3, 0, .1, 1); }
+::view-transition-old(.project), ::view-transition-new(.project) { height: 100%; object-fit: cover; object-position: top; overflow: clip; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }

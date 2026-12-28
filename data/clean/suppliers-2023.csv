@@ -1,0 +1,334 @@
+economy,product,hs_codes,year,rank,supplier,supplier_as_written,iso_numeric,trade_value_1000usd,share_percent,quantity_kg,quantity_incomplete
+Singapore,Rice,1006,2023,1,India,India,356,108344.14,35.313964480215844,179000000,no
+Singapore,Rice,1006,2023,2,Thailand,Thailand,764,96876.54,31.576185777340697,106000000,no
+Singapore,Rice,1006,2023,3,Vietnam,Vietnam,704,74720.11,24.35446264558305,120000000,no
+Singapore,Rice,1006,2023,4,Japan,Japan,392,9012.39,2.937521312568012,5870000,no
+Singapore,Rice,1006,2023,5,Cambodia,Cambodia,116,6729.56,2.1934498977746406,9450000,no
+Singapore,Rice,1006,2023,6,Pakistan,Pakistan,586,3036.55,0.9897408280909279,4660000,no
+Singapore,Rice,1006,2023,7,"Other Asia, nes","Other Asia, nes",,1925.7,0.6276675545124235,1840000,no
+Singapore,Rice,1006,2023,8,Myanmar,Myanmar,104,1886.88,0.6150144650041033,3740000,no
+Singapore,Rice,1006,2023,9,Australia,Australia,036,1395.04,0.4547028847935874,1220000,no
+Singapore,Rice,1006,2023,10,United States,United States,840,1309.23,0.4267337552029393,971070,no
+Singapore,Rice,1006,2023,11,Bangladesh,Bangladesh,050,486.62,0.1586101601375269,355400,no
+Singapore,Rice,1006,2023,12,Italy,Italy,380,359.91,0.1173099805497047,93900,no
+Singapore,Rice,1006,2023,13,China,China,156,290.05,0.09453963451541177,286600,no
+Singapore,Rice,1006,2023,14,South Korea,"Korea, Rep.",410,136.22,0.044399893169072197,54130,no
+Singapore,Rice,1006,2023,15,Malaysia,Malaysia,458,117.26,0.03822002255913527,92661.6,no
+Singapore,Rice,1006,2023,16,Hong Kong,"Hong Kong, China",344,88.13,0.02872531628975432,40980,no
+Singapore,Rice,1006,2023,17,Spain,Spain,724,53.82,0.017542227649093127,21830,no
+Singapore,Rice,1006,2023,18,Sri Lanka,Sri Lanka,144,19.68,0.006414549240694031,15800,no
+Singapore,Rice,1006,2023,19,United Kingdom,United Kingdom,826,7.02,0.002288116649881712,1300,no
+Singapore,Rice,1006,2023,20,Turkey,Turkey,792,5.26,0.0017144577746976931,3000,no
+Singapore,Rice,1006,2023,21,Germany,Germany,276,1.18,0.0003846122004074673,530,no
+Singapore,Rice,1006,2023,22,France,France,250,0.72,0.00023467863075709867,190,no
+Singapore,Rice,1006,2023,23,Indonesia,Indonesia,360,0.23,0.0000749667848251843,80,no
+Singapore,Rice,1006,2023,24,Fiji,Fiji,242,0.21,0.00006844793397082046,30,no
+Singapore,Rice,1006,2023,25,Iran,"Iran, Islamic Rep.",364,0.05,0.00001629712713590963,30,no
+Singapore,Rice,1006,2023,26,Canada,Canada,124,0.04,0.000013037701708727705,31.565,no
+Singapore,Rice,1006,2023,27,Solomon Islands,Solomon Islands,090,0,0,1.061,no
+Singapore,Wheat,100110+100190,2023,1,Australia,Australia,036,41289.15,54.706107282885554,117000000,no
+Singapore,Wheat,100110+100190,2023,2,United States,United States,840,18365.67,24.333615812921135,47400120,no
+Singapore,Wheat,100110+100190,2023,3,Canada,Canada,124,13856.08,18.35862930092397,33900000.375,no
+Singapore,Wheat,100110+100190,2023,4,Malaysia,Malaysia,458,1597.25,2.1162782439839267,2871000,no
+Singapore,Wheat,100110+100190,2023,5,France,France,250,171.14,0.226752141916049,299520,no
+Singapore,Wheat,100110+100190,2023,6,Japan,Japan,392,80.93,0.10722829756495175,292500,no
+Singapore,Wheat,100110+100190,2023,7,Sri Lanka,Sri Lanka,144,44.59,0.059079572326964036,64500,no
+Singapore,Wheat,100110+100190,2023,8,Philippines,Philippines,608,27.8,0.03683364231194438,1390,no
+Singapore,Wheat,100110+100190,2023,9,Italy,Italy,380,11.05,0.01464071034341674,10040,no
+Singapore,Wheat,100110+100190,2023,10,Vietnam,Vietnam,704,9.15,0.012123303135046441,1420,no
+Singapore,Wheat,100110+100190,2023,11,United Kingdom,United Kingdom,826,6.64,0.008797675717673047,2039.79,no
+Singapore,Wheat,100110+100190,2023,12,Estonia,Estonia,233,6.23,0.008254445741129983,,yes
+Singapore,Wheat,100110+100190,2023,13,Germany,Germany,276,4.38,0.00580328609087469,1340,no
+Singapore,Wheat,100110+100190,2023,14,Bangladesh,Bangladesh,050,1.8,0.0023849120921402836,910,no
+Singapore,Wheat,100110+100190,2023,15,China,China,156,0.88,0.0011659570228241386,720.072,no
+Singapore,Wheat,100110+100190,2023,16,New Zealand,New Zealand,554,0.86,0.0011394579995781355,20,no
+Singapore,Wheat,100110+100190,2023,17,India,India,356,0.55,0.0007287231392650867,1772.415,no
+Singapore,Wheat,100110+100190,2023,18,Netherlands,Netherlands,528,0.32,0.00042398437193605045,400,no
+Singapore,Wheat,100110+100190,2023,19,Ukraine,Ukraine,804,0,0,10,no
+Singapore,Wheat,100110+100190,2023,20,Bulgaria,Bulgaria,100,0,0,10,no
+Singapore,Wheat,100110+100190,2023,21,Thailand,Thailand,764,0,0,7.959,no
+Singapore,Maize,100590,2023,1,Malaysia,Malaysia,458,2070.07,54.63281130412292,5360000,no
+Singapore,Maize,100590,2023,2,China,China,156,441.83,11.660675734878835,183400,no
+Singapore,Maize,100590,2023,3,Indonesia,Indonesia,360,352.27,9.297028814534476,444100,no
+Singapore,Maize,100590,2023,4,United States,United States,840,333.67,8.806141892712176,252430,no
+Singapore,Maize,100590,2023,5,Australia,Australia,036,151.35,3.9943943880540287,47260,no
+Singapore,Maize,100590,2023,6,South Africa,South Africa,710,125.22,3.3047774382036703,139930,no
+Singapore,Maize,100590,2023,7,India,India,356,108.89,2.8737998342596844,223260,no
+Singapore,Maize,100590,2023,8,"Other Asia, nes","Other Asia, nes",,46.11,1.2169245142594733,2520,no
+Singapore,Maize,100590,2023,9,United Kingdom,United Kingdom,826,35.89,0.9472006249571134,1550,no
+Singapore,Maize,100590,2023,10,Cambodia,Cambodia,116,35.15,0.9276707151641831,7660,no
+Singapore,Maize,100590,2023,11,New Zealand,New Zealand,554,25.6,0.6756293117554222,1300,no
+Singapore,Maize,100590,2023,12,Spain,Spain,724,20.28,0.5352250954062485,5980,no
+Singapore,Maize,100590,2023,13,Japan,Japan,392,11.19,0.29532390619309273,360,no
+Singapore,Maize,100590,2023,14,Estonia,Estonia,233,9.58,0.25283315650847443,1410,no
+Singapore,Maize,100590,2023,15,Thailand,Thailand,764,5.6,0.1477939119464986,7860,no
+Singapore,Maize,100590,2023,16,Philippines,Philippines,608,3.97,0.10477532686207133,80,no
+Singapore,Maize,100590,2023,17,Russia,Russian Federation,643,3.11,0.08207840467028761,360,no
+Singapore,Maize,100590,2023,18,Netherlands,Netherlands,528,2.27,0.05990931787831283,790,no
+Singapore,Maize,100590,2023,19,United Arab Emirates,United Arab Emirates,784,2.24,0.059117564778599446,1440,no
+Singapore,Maize,100590,2023,20,Hong Kong,"Hong Kong, China",344,1.56,0.04117116118509604,590,no
+Singapore,Maize,100590,2023,21,Greece,Greece,300,1.31,0.034573218687484496,1720,no
+Singapore,Maize,100590,2023,22,Brazil,Brazil,076,0.55,0.014515473494745398,50,no
+Singapore,Maize,100590,2023,23,Germany,Germany,276,0.42,0.011084543395987394,80,no
+Singapore,Maize,100590,2023,24,Bulgaria,Bulgaria,100,0.3,0.007917530997133854,531.888,no
+Singapore,Maize,100590,2023,25,France,France,250,0.25,0.006597942497611544,110,no
+Singapore,Maize,100590,2023,26,Israel,Israel,376,0.24,0.006334024797707083,50,no
+Singapore,Maize,100590,2023,27,Canada,Canada,124,0.06,0.0015835061994267708,99.811,no
+Singapore,Maize,100590,2023,28,Myanmar,Myanmar,104,0.05,0.001319588499522309,80,no
+Singapore,Maize,100590,2023,29,Vietnam,Vietnam,704,0.01,0.0002639176999044618,40,no
+Singapore,Maize,100590,2023,30,Italy,Italy,380,0,0,5.253,no
+Singapore,Dairy,040221,2023,1,New Zealand,New Zealand,554,112241.37,70.84912753873994,35100000,no
+Singapore,Dairy,040221,2023,2,Germany,Germany,276,8973.66,5.664364056045369,2570000,no
+Singapore,Dairy,040221,2023,3,Denmark,Denmark,208,5932.02,3.7444165332475547,1580000,no
+Singapore,Dairy,040221,2023,4,Netherlands,Netherlands,528,4915.21,3.1025845476555562,1230000,no
+Singapore,Dairy,040221,2023,5,Austria,Austria,040,4670.48,2.948105793676022,760725,no
+Singapore,Dairy,040221,2023,6,Malaysia,Malaysia,458,3739.56,2.360489393338395,940436,no
+Singapore,Dairy,040221,2023,7,Australia,Australia,036,3606.62,2.2765748526035474,1360000,no
+Singapore,Dairy,040221,2023,8,Uruguay,Uruguay,858,3196.31,2.017578499294421,1280000,no
+Singapore,Dairy,040221,2023,9,Ireland,Ireland,372,2925.35,1.8465428143424556,347631,no
+Singapore,Dairy,040221,2023,10,Slovenia,Slovenia,705,1911.81,1.2067749219368795,331200,no
+Singapore,Dairy,040221,2023,11,Finland,Finland,246,1675.52,1.0576236745302514,392900,no
+Singapore,Dairy,040221,2023,12,France,France,250,1118.23,0.7058504354289791,215010,no
+Singapore,Dairy,040221,2023,13,Spain,Spain,724,797.56,0.5034367467164507,59390.1,no
+Singapore,Dairy,040221,2023,14,United States,United States,840,725.35,0.4578562669025245,177494,no
+Singapore,Dairy,040221,2023,15,Belgium,Belgium,056,566.54,0.35761203481209936,98000,no
+Singapore,Dairy,040221,2023,16,United Kingdom,United Kingdom,826,520.2,0.328361246353751,112451,no
+Singapore,Dairy,040221,2023,17,Philippines,Philippines,608,269.02,0.16981111590558648,66672,no
+Singapore,Dairy,040221,2023,18,United Arab Emirates,United Arab Emirates,784,221.59,0.13987229638509743,42982.7,no
+Singapore,Dairy,040221,2023,19,Japan,Japan,392,159.71,0.10081233113255973,13105.2,no
+Singapore,Dairy,040221,2023,20,Bahrain,Bahrain,048,84,0.05302257726588828,8640,no
+Singapore,Dairy,040221,2023,21,"Other Asia, nes","Other Asia, nes",,53.24,0.03360621444804633,8892.2,no
+Singapore,Dairy,040221,2023,22,Poland,Poland,616,33.46,0.021120659944245498,40903.2,no
+Singapore,Dairy,040221,2023,23,Sweden,Sweden,752,27.4,0.017295459727206416,5700,no
+Singapore,Dairy,040221,2023,24,Saudi Arabia,Saudi Arabia,682,25.55,0.016127700585041017,2964,no
+Singapore,Dairy,040221,2023,25,Oman,Oman,512,15.11,0.009537751696280617,2342.4,no
+Singapore,Dairy,040221,2023,26,India,India,356,14.23,0.008982277077304646,1972.22,no
+Singapore,Dairy,040221,2023,27,Italy,Italy,380,2.01,0.0012687545274337553,62.9,no
+Singapore,Dairy,040221,2023,28,China,China,156,0.93,0.0005870356768723345,51.09,no
+Singapore,Dairy,040221,2023,29,Thailand,Thailand,764,0.87,0.0005491624073967,59.46,no
+Singapore,Dairy,040221,2023,30,Indonesia,Indonesia,360,0.1,0.00006312211579272415,38,no
+Singapore,Dairy,040221,2023,31,Vietnam,Vietnam,704,0.07,0.0000441854810549069,59.8,no
+Singapore,Dairy,040221,2023,32,Sri Lanka,Sri Lanka,144,0.03,0.000018936634737817245,17.2,no
+Singapore,Dairy,040221,2023,33,Pakistan,Pakistan,586,0,0,3,no
+Singapore,Palm oil,151110+151190,2023,1,Malaysia,Malaysia,458,130090.63,64.23463218926061,121079440,no
+Singapore,Palm oil,151110+151190,2023,2,Indonesia,Indonesia,360,72278.04,35.68860658727432,62600000.619,no
+Singapore,Palm oil,151110+151190,2023,3,China,China,156,78.21,0.03861762052748974,16790,no
+Singapore,Palm oil,151110+151190,2023,4,Japan,Japan,392,24.3,0.011998570244444453,5580,no
+Singapore,Palm oil,151110+151190,2023,5,Germany,Germany,276,19.56,0.009658108394293558,4860,no
+Singapore,Palm oil,151110+151190,2023,6,India,India,356,13.73,0.006779439072272523,8050,no
+Singapore,Palm oil,151110+151190,2023,7,United Kingdom,United Kingdom,826,7.84,0.00387114365088249,642.241,no
+Singapore,Palm oil,151110+151190,2023,8,Italy,Italy,380,3.56,0.0017578152292272529,2579.825,no
+Singapore,Palm oil,151110+151190,2023,9,United States,United States,840,3.07,0.0015158687510470974,580,no
+Singapore,Palm oil,151110+151190,2023,10,Philippines,Philippines,608,2.24,0.0011060410431092827,20,no
+Singapore,Palm oil,151110+151190,2023,11,Netherlands,Netherlands,528,1.9,0.0009381598133516237,1653.371,no
+Singapore,Palm oil,151110+151190,2023,12,Brazil,Brazil,076,0.46,0.00022713342849565627,60,no
+Singapore,Palm oil,151110+151190,2023,13,South Korea,"Korea, Rep.",410,0.27,0.00013331744716049392,1020,no
+Singapore,Palm oil,151110+151190,2023,14,Sweden,Sweden,752,0.24,0.00011850439747599458,213.024,no
+Singapore,Palm oil,151110+151190,2023,15,Papua New Guinea,Papua New Guinea,598,0.04,0.000019750732912665764,6010,yes
+Singapore,Palm oil,151110+151190,2023,16,Nigeria,Nigeria,566,0.02,0.000009875366456332882,50,no
+Singapore,Palm oil,151110+151190,2023,17,Sri Lanka,Sri Lanka,144,0,0,2.475,no
+Singapore,Palm oil,151110+151190,2023,18,Spain,Spain,724,0,0,1.238,no
+Singapore,Palm oil,151110+151190,2023,19,Thailand,Thailand,764,0,0,,yes
+Singapore,Palm oil,151110+151190,2023,20,Vietnam,Vietnam,704,0,0,,yes
+Singapore,Palm oil,151110+151190,2023,21,Mexico,Mexico,484,0,0,,yes
+United Arab Emirates,Rice,1006,2023,1,India,India,356,462600.14,72.10176551702467,553000000,no
+United Arab Emirates,Rice,1006,2023,2,Pakistan,Pakistan,586,104796.05,16.333717979874354,139000000,no
+United Arab Emirates,Rice,1006,2023,3,Vietnam,Vietnam,704,38298.82,5.969329233706533,55500000,no
+United Arab Emirates,Rice,1006,2023,4,Australia,Australia,036,12032.72,1.875443349351371,9190000,no
+United Arab Emirates,Rice,1006,2023,5,Thailand,Thailand,764,9657.64,1.505258720258576,14700000,no
+United Arab Emirates,Rice,1006,2023,6,United States,United States,840,3081.23,0.4802465536738098,1710000,no
+United Arab Emirates,Rice,1006,2023,7,Argentina,Argentina,032,2979.85,0.4644452679497806,4860000,no
+United Arab Emirates,Rice,1006,2023,8,Sri Lanka,Sri Lanka,144,2516.39,0.3922094829659708,1190000,no
+United Arab Emirates,Rice,1006,2023,9,Bangladesh,Bangladesh,050,1069.29,0.16666163752068758,740823,no
+United Arab Emirates,Rice,1006,2023,10,Italy,Italy,380,1061.7,0.16547864522787456,321634,no
+United Arab Emirates,Rice,1006,2023,11,Japan,Japan,392,705.47,0.10995593844674452,323901,no
+United Arab Emirates,Rice,1006,2023,12,United Kingdom,United Kingdom,826,439.89,0.0685621185356407,100860,no
+United Arab Emirates,Rice,1006,2023,13,Turkey,Turkey,792,332.16,0.05177110935187983,230290,no
+United Arab Emirates,Rice,1006,2023,14,Brazil,Brazil,076,295.07,0.04599018917527451,377636,no
+United Arab Emirates,Rice,1006,2023,15,Iran,"Iran, Islamic Rep.",364,275.56,0.04294932229348508,273048,no
+United Arab Emirates,Rice,1006,2023,16,Bulgaria,Bulgaria,100,219.53,0.034216376553522936,250500,no
+United Arab Emirates,Rice,1006,2023,17,"Other Asia, nes","Other Asia, nes",,215.5,0.033588252846008256,138022,no
+United Arab Emirates,Rice,1006,2023,18,China,China,156,209.93,0.0327201017167634,260048,no
+United Arab Emirates,Rice,1006,2023,19,Spain,Spain,724,166.76,0.025991540810210382,54072.2,no
+United Arab Emirates,Rice,1006,2023,20,South Korea,"Korea, Rep.",410,162.96,0.025399265353993065,104322,no
+United Arab Emirates,Rice,1006,2023,21,Philippines,Philippines,608,138.01,0.021510509398039907,97469.3,no
+United Arab Emirates,Rice,1006,2023,22,Cambodia,Cambodia,116,78.69,0.012264777802563295,100655,no
+United Arab Emirates,Rice,1006,2023,23,Iceland,Iceland,352,75.03,0.011694323021048721,101200,no
+United Arab Emirates,Rice,1006,2023,24,France,France,250,42.28,0.006589843760228442,8996.14,no
+United Arab Emirates,Rice,1006,2023,25,Egypt,"Egypt, Arab Rep.",818,36.03,0.005615706496713121,189762,no
+United Arab Emirates,Rice,1006,2023,26,Malaysia,Malaysia,458,22.82,0.003556769976547139,30675.2,no
+United Arab Emirates,Rice,1006,2023,27,Uruguay,Uruguay,858,20.16,0.003142177157195018,12136.5,no
+United Arab Emirates,Rice,1006,2023,28,Myanmar,Myanmar,104,11.63,0.0018126746199493087,26724.5,no
+United Arab Emirates,Rice,1006,2023,29,Poland,Poland,616,10.81,0.0016848678109760986,5329.28,no
+United Arab Emirates,Rice,1006,2023,30,Mexico,Mexico,484,7.87,0.0012266336422184917,3646.17,no
+United Arab Emirates,Rice,1006,2023,31,Belgium,Belgium,056,7.69,0.0011985784890292505,708.23,no
+United Arab Emirates,Rice,1006,2023,32,Indonesia,Indonesia,360,7.29,0.00113623370416427,2382.4,no
+United Arab Emirates,Rice,1006,2023,33,Greece,Greece,300,6.79,0.0010583027230830443,907,no
+United Arab Emirates,Rice,1006,2023,34,Jordan,Jordan,400,3.17,0.0004940824200549707,25100,no
+United Arab Emirates,Rice,1006,2023,35,Unspecified,Unspecified,,1.32,0.00020573779005443574,500,no
+United Arab Emirates,Rice,1006,2023,36,Portugal,Portugal,620,1.2,0.00018703435459494158,470.88,no
+United Arab Emirates,Rice,1006,2023,37,Mauritania,Mauritania,478,0.82,0.0001278068089732101,150,no
+United Arab Emirates,Rice,1006,2023,38,Albania,Albania,008,0.82,0.0001278068089732101,,yes
+United Arab Emirates,Rice,1006,2023,39,Czech Republic,Czech Republic,203,0.63,0.00009819303616234432,60.06,no
+United Arab Emirates,Rice,1006,2023,40,Uganda,Uganda,800,0.56,0.00008728269881097273,1950,no
+United Arab Emirates,Rice,1006,2023,41,Nigeria,Nigeria,566,0.5,0.00007793098108122565,320,no
+United Arab Emirates,Rice,1006,2023,42,Algeria,Algeria,012,0.48,0.00007481374183797663,200,no
+United Arab Emirates,Rice,1006,2023,43,Lebanon,Lebanon,422,0.45,0.00007013788297310309,334.98,no
+United Arab Emirates,Rice,1006,2023,44,Netherlands,Netherlands,528,0.36,0.000056110306378482476,48.6,no
+United Arab Emirates,Rice,1006,2023,45,South Africa,South Africa,710,0.36,0.000056110306378482476,23,no
+United Arab Emirates,Rice,1006,2023,46,Denmark,Denmark,208,0.25,0.000038965490540612827,53,no
+United Arab Emirates,Rice,1006,2023,47,Germany,Germany,276,0.25,0.000038965490540612827,10.16,no
+United Arab Emirates,Rice,1006,2023,48,Israel,Israel,376,0.24,0.000037406870918988315,100,no
+United Arab Emirates,Rice,1006,2023,49,Nepal,Nepal,524,0.11,0.000017144815837869643,130,no
+United Arab Emirates,Rice,1006,2023,50,Canada,Canada,124,0.09,0.000014027576594620619,9,no
+United Arab Emirates,Rice,1006,2023,51,Zimbabwe,Zimbabwe,716,0.01,0.000001558619621624513,5,no
+United Arab Emirates,Wheat,100110+100190,2023,1,Russia,Russian Federation,643,215661.32,39.42088900598056,696000000,no
+United Arab Emirates,Wheat,100110+100190,2023,2,Canada,Canada,124,102858.14,18.801513967834428,249320000,no
+United Arab Emirates,Wheat,100110+100190,2023,3,Australia,Australia,036,97489.61,17.82019647772875,250230000,no
+United Arab Emirates,Wheat,100110+100190,2023,4,Romania,Romania,642,75138.71,13.734659265567705,201000000,no
+United Arab Emirates,Wheat,100110+100190,2023,5,Ukraine,Ukraine,804,18876.24,3.45040159213646,54500000,no
+United Arab Emirates,Wheat,100110+100190,2023,6,Bulgaria,Bulgaria,100,12954.26,2.3679185753597993,44000000,no
+United Arab Emirates,Wheat,100110+100190,2023,7,Turkey,Turkey,792,11261.54,2.0585050595832874,24100000,no
+United Arab Emirates,Wheat,100110+100190,2023,8,United States,United States,840,8612.61,1.5743052247932001,24900752.38,no
+United Arab Emirates,Wheat,100110+100190,2023,9,India,India,356,3216.77,0.5879957199917357,8824250,no
+United Arab Emirates,Wheat,100110+100190,2023,10,Serbia,"Serbia, FR(Serbia/Montenegro)",688,584.29,0.10680279262551293,223976,no
+United Arab Emirates,Wheat,100110+100190,2023,11,Saudi Arabia,Saudi Arabia,682,216.22,0.03952301052814255,270000,no
+United Arab Emirates,Wheat,100110+100190,2023,12,Oman,Oman,512,119.05,0.02176123579398469,395000,no
+United Arab Emirates,Wheat,100110+100190,2023,13,Yemen,Yemen,887,29.71,0.005430712435441286,31840,no
+United Arab Emirates,Wheat,100110+100190,2023,14,Pakistan,Pakistan,586,12.56,0.002295851504178477,14364,no
+United Arab Emirates,Wheat,100110+100190,2023,15,Italy,Italy,380,10.77,0.001968656106688073,9652.6,no
+United Arab Emirates,Wheat,100110+100190,2023,16,Indonesia,Indonesia,360,7.53,0.0013764141581579564,17276,no
+United Arab Emirates,Wheat,100110+100190,2023,17,United Kingdom,United Kingdom,826,6.88,0.0012576001870022232,2289.95,no
+United Arab Emirates,Wheat,100110+100190,2023,18,Vietnam,Vietnam,704,5.67,0.0010364234099277043,16412,no
+United Arab Emirates,Wheat,100110+100190,2023,19,Bahrain,Bahrain,048,2.68,0.0004898791426113312,2860,no
+United Arab Emirates,Wheat,100110+100190,2023,20,Syria,Syrian Arab Republic,760,2.39,0.0004368698324033886,10000,no
+United Arab Emirates,Wheat,100110+100190,2023,21,Iran,"Iran, Islamic Rep.",364,2.08,0.0003802047076983465,7498,no
+United Arab Emirates,Wheat,100110+100190,2023,22,France,France,250,1.43,0.00026139073654261327,162.68,no
+United Arab Emirates,Wheat,100110+100190,2023,23,Germany,Germany,276,1.39,0.0002540791075484143,498.1,no
+United Arab Emirates,Wheat,100110+100190,2023,24,Lebanon,Lebanon,422,0.87,0.00015902793062382765,331.15,no
+United Arab Emirates,Wheat,100110+100190,2023,25,Nigeria,Nigeria,566,0.48,0.00008773954793038766,752,no
+United Arab Emirates,Wheat,100110+100190,2023,26,Spain,Spain,724,0.18,0.00003290233047389538,0.42,no
+United Arab Emirates,Wheat,100110+100190,2023,27,Uganda,Uganda,800,0.08,0.000014623257988397944,300,no
+United Arab Emirates,Wheat,100110+100190,2023,28,Egypt,"Egypt, Arab Rep.",818,0.08,0.000014623257988397944,100,no
+United Arab Emirates,Wheat,100110+100190,2023,29,Qatar,Qatar,634,0.07,0.000012795350739848201,13,no
+United Arab Emirates,Wheat,100110+100190,2023,30,Netherlands,Netherlands,528,0.06,0.000010967443491298458,6,no
+United Arab Emirates,Wheat,100110+100190,2023,31,Greece,Greece,300,0.06,0.000010967443491298458,5,no
+United Arab Emirates,Maize,100590,2023,1,Argentina,Argentina,032,78890.63,41.094817838477766,240000000,no
+United Arab Emirates,Maize,100590,2023,2,Brazil,Brazil,076,38887.01,20.256582971045653,88700000,no
+United Arab Emirates,Maize,100590,2023,3,South Africa,South Africa,710,18843.52,9.815754061486295,23800000,no
+United Arab Emirates,Maize,100590,2023,4,Paraguay,Paraguay,600,14587.06,7.5985268909494765,44000000,no
+United Arab Emirates,Maize,100590,2023,5,Australia,Australia,036,12880.17,6.709392989745755,67500000,no
+United Arab Emirates,Maize,100590,2023,6,Romania,Romania,642,8525.5,4.441007372890065,27200000,no
+United Arab Emirates,Maize,100590,2023,7,Russia,Russian Federation,643,6210.23,3.2349630188661163,19800000,no
+United Arab Emirates,Maize,100590,2023,8,Pakistan,Pakistan,586,4800.66,2.5007057011012166,28800000,no
+United Arab Emirates,Maize,100590,2023,9,India,India,356,4135.63,2.1542857687578842,14500000,no
+United Arab Emirates,Maize,100590,2023,10,United States,United States,840,2807.41,1.4624043761333998,2200000,no
+United Arab Emirates,Maize,100590,2023,11,Thailand,Thailand,764,455.25,0.23714369908019498,80293.1,no
+United Arab Emirates,Maize,100590,2023,12,South Sudan,South Sudan,728,324.39,0.16897758274491917,800999,no
+United Arab Emirates,Maize,100590,2023,13,Iran,"Iran, Islamic Rep.",364,174.99,0.09115381856571844,2090000,no
+United Arab Emirates,Maize,100590,2023,14,Kenya,Kenya,404,165.19,0.08604891301714973,33581.9,no
+United Arab Emirates,Maize,100590,2023,15,Czech Republic,Czech Republic,203,63.49,0.033072495232513086,23188,no
+United Arab Emirates,Maize,100590,2023,16,Turkey,Turkey,792,46.43,0.024185792308167937,97612,no
+United Arab Emirates,Maize,100590,2023,17,Sudan,Sudan,729,36.55,0.01903921406124355,234350,no
+United Arab Emirates,Maize,100590,2023,18,Jordan,Jordan,400,34.72,0.01808595108635776,6814,no
+United Arab Emirates,Maize,100590,2023,19,Peru,Peru,604,31.99,0.016663870254970757,7529.6,no
+United Arab Emirates,Maize,100590,2023,20,South Korea,"Korea, Rep.",410,12.55,0.006537404554544639,5692,no
+United Arab Emirates,Maize,100590,2023,21,Philippines,Philippines,608,12.14,0.006323831975471867,8687.29,no
+United Arab Emirates,Maize,100590,2023,22,Mexico,Mexico,484,11.9,0.006198813880404877,7974.99,no
+United Arab Emirates,Maize,100590,2023,23,Egypt,"Egypt, Arab Rep.",818,11.51,0.00599565947592102,58337,no
+United Arab Emirates,Maize,100590,2023,24,United Kingdom,United Kingdom,826,8.93,0.004651714953950887,907.5,no
+United Arab Emirates,Maize,100590,2023,25,Slovakia,Slovak Republic,703,3.86,0.0020107076956607417,3000,no
+United Arab Emirates,Maize,100590,2023,26,Netherlands,Netherlands,528,2.73,0.0014220808313870014,572,no
+United Arab Emirates,Maize,100590,2023,27,Spain,Spain,724,2.6,0.0013543626965590487,618.76,no
+United Arab Emirates,Maize,100590,2023,28,Lebanon,Lebanon,422,1.45,0.0007553176576963926,1395.4,no
+United Arab Emirates,Maize,100590,2023,29,Yemen,Yemen,887,1.44,0.0007501085704019348,1760,no
+United Arab Emirates,Maize,100590,2023,30,Syria,Syrian Arab Republic,760,0.93,0.0004844451183845829,755,no
+United Arab Emirates,Maize,100590,2023,31,Oman,Oman,512,0.29,0.00015106353153927852,1500,no
+United Arab Emirates,Maize,100590,2023,32,Bahrain,Bahrain,048,0.25,0.000130227182361447,130,no
+United Arab Emirates,Maize,100590,2023,33,France,France,250,0.25,0.000130227182361447,80,no
+United Arab Emirates,Maize,100590,2023,34,Sri Lanka,Sri Lanka,144,0.18,0.00009376357130024184,211.5,no
+United Arab Emirates,Maize,100590,2023,35,Italy,Italy,380,0.12,0.00006250904753349456,6,no
+United Arab Emirates,Maize,100590,2023,36,Uganda,Uganda,800,0.06,0.00003125452376674728,230,no
+United Arab Emirates,Maize,100590,2023,37,Vietnam,Vietnam,704,0.06,0.00003125452376674728,47.5,no
+United Arab Emirates,Maize,100590,2023,38,Georgia,Georgia,268,0.04,0.00002083634917783152,11.85,no
+United Arab Emirates,Maize,100590,2023,39,Indonesia,Indonesia,360,0.04,0.00002083634917783152,5,no
+United Arab Emirates,Maize,100590,2023,40,Azerbaijan,Azerbaijan,031,0.02,0.00001041817458891576,25,no
+United Arab Emirates,Maize,100590,2023,41,Japan,Japan,392,0.02,0.00001041817458891576,25,no
+United Arab Emirates,Maize,100590,2023,42,China,China,156,0.02,0.00001041817458891576,19,no
+United Arab Emirates,Maize,100590,2023,43,Uzbekistan,Uzbekistan,860,0.01,0.00000520908729445788,6.5,no
+United Arab Emirates,Maize,100590,2023,44,New Zealand,New Zealand,554,0,0,0.12,no
+United Arab Emirates,Dairy,040221,2023,1,New Zealand,New Zealand,554,371668.36,61.38412185090154,101000000,no
+United Arab Emirates,Dairy,040221,2023,2,Ireland,Ireland,372,52597.06,8.686842054672557,18200000,no
+United Arab Emirates,Dairy,040221,2023,3,Australia,Australia,036,43029.46,7.106673314399144,13200000,no
+United Arab Emirates,Dairy,040221,2023,4,Netherlands,Netherlands,528,31922.88,5.272329223159345,10900000,no
+United Arab Emirates,Dairy,040221,2023,5,Oman,Oman,512,25644.36,4.235379409289468,6150000,no
+United Arab Emirates,Dairy,040221,2023,6,Belgium,Belgium,056,9056.09,1.4956886081256175,3340000,no
+United Arab Emirates,Dairy,040221,2023,7,France,France,250,8232.89,1.3597302792873431,3190000,no
+United Arab Emirates,Dairy,040221,2023,8,Uruguay,Uruguay,858,7928.4,1.3094412224992404,2250000,no
+United Arab Emirates,Dairy,040221,2023,9,Malaysia,Malaysia,458,7767.12,1.2828044886860275,3520000,no
+United Arab Emirates,Dairy,040221,2023,10,Germany,Germany,276,7366.53,1.2166437173676063,2520000,no
+United Arab Emirates,Dairy,040221,2023,11,Denmark,Denmark,208,7080.47,1.1693985284129456,2230000,no
+United Arab Emirates,Dairy,040221,2023,12,Iran,"Iran, Islamic Rep.",364,6386.24,1.0547406680759734,1950000,no
+United Arab Emirates,Dairy,040221,2023,13,Argentina,Argentina,032,4102.09,0.6774942919633103,1190000,no
+United Arab Emirates,Dairy,040221,2023,14,Canada,Canada,124,3936.79,0.6501936217046044,1490000,no
+United Arab Emirates,Dairy,040221,2023,15,Singapore,Singapore,702,3114.67,0.5144136638516862,914046,no
+United Arab Emirates,Dairy,040221,2023,16,United Kingdom,United Kingdom,826,2658.43,0.43906183203782045,915715,no
+United Arab Emirates,Dairy,040221,2023,17,China,China,156,2587.4,0.4273306365842458,2060000,no
+United Arab Emirates,Dairy,040221,2023,18,Portugal,Portugal,620,2361.14,0.3899619151520933,242463,no
+United Arab Emirates,Dairy,040221,2023,19,United States,United States,840,2331.2,0.38501707505804816,737962,no
+United Arab Emirates,Dairy,040221,2023,20,Belarus,Belarus,112,1086.96,0.1795204872619664,465347,no
+United Arab Emirates,Dairy,040221,2023,21,Poland,Poland,616,918.57,0.15170947779515756,430343,no
+United Arab Emirates,Dairy,040221,2023,22,Lithuania,Lithuania,440,905.01,0.1494699309790169,349000,no
+United Arab Emirates,Dairy,040221,2023,23,Czech Republic,Czech Republic,203,851.7,0.1406653409518444,175968,no
+United Arab Emirates,Dairy,040221,2023,24,Sweden,Sweden,752,403.1,0.06657531870105493,158418,no
+United Arab Emirates,Dairy,040221,2023,25,Spain,Spain,724,302.77,0.05000498447809079,161393,no
+United Arab Emirates,Dairy,040221,2023,26,Jordan,Jordan,400,251.83,0.04159181966878358,137085,no
+United Arab Emirates,Dairy,040221,2023,27,Vietnam,Vietnam,704,219.32,0.03622252269291829,42249,no
+United Arab Emirates,Dairy,040221,2023,28,Saudi Arabia,Saudi Arabia,682,203.92,0.033679084568392754,37236,no
+United Arab Emirates,Dairy,040221,2023,29,Brazil,Brazil,076,162.28,0.02680189213298733,160998,no
+United Arab Emirates,Dairy,040221,2023,30,India,India,356,145.71,0.024065218774325756,124935,no
+United Arab Emirates,Dairy,040221,2023,31,South Korea,"Korea, Rep.",410,49.18,0.008122486166504295,8805,no
+United Arab Emirates,Dairy,040221,2023,32,Bahrain,Bahrain,048,43.9,0.007250450238095537,65425.1,no
+United Arab Emirates,Dairy,040221,2023,33,Pakistan,Pakistan,586,38.23,0.006314002564974769,9247.4,no
+United Arab Emirates,Dairy,040221,2023,34,Switzerland,Switzerland,756,33.81,0.0055840027915719835,13527.3,no
+United Arab Emirates,Dairy,040221,2023,35,Philippines,Philippines,608,28.75,0.004748301693513592,5829,no
+United Arab Emirates,Dairy,040221,2023,36,Kazakhstan,Kazakhstan,398,18.35,0.0030306551678599795,908,no
+United Arab Emirates,Dairy,040221,2023,37,Turkey,Turkey,792,17.73,0.00292825700959986,1979.38,no
+United Arab Emirates,Dairy,040221,2023,38,Italy,Italy,380,11.8,0.0019488681733377524,2881.73,no
+United Arab Emirates,Dairy,040221,2023,39,Egypt,"Egypt, Arab Rep.",818,9.2,0.0015194565419243496,6087.5,no
+United Arab Emirates,Dairy,040221,2023,40,Sri Lanka,Sri Lanka,144,2.54,0.00041950213222693994,738.3,no
+United Arab Emirates,Dairy,040221,2023,41,Nigeria,Nigeria,566,2.53,0.00041785054902919607,4042,no
+United Arab Emirates,Dairy,040221,2023,42,Japan,Japan,392,0.67,0.00011065607424883849,20,no
+United Arab Emirates,Dairy,040221,2023,43,Austria,Austria,040,0.09,0.000014864248779694723,5,no
+United Arab Emirates,Dairy,040221,2023,44,Israel,Israel,376,0.06,0.000009909499186463147,50,no
+United Arab Emirates,Dairy,040221,2023,45,Hungary,Hungary,348,0.06,0.000009909499186463147,2,no
+United Arab Emirates,Dairy,040221,2023,46,Uganda,Uganda,800,0.02,0.000003303166395487716,70,no
+United Arab Emirates,Palm oil,151110+151190,2023,1,Indonesia,Indonesia,360,206716.52,51.989133404118746,177021390,no
+United Arab Emirates,Palm oil,151110+151190,2023,2,Malaysia,Malaysia,458,119998.1,30.179480716590923,109062962.8,no
+United Arab Emirates,Palm oil,151110+151190,2023,3,Oman,Oman,512,43233.79,10.873283257069415,32900000,no
+United Arab Emirates,Palm oil,151110+151190,2023,4,Saudi Arabia,Saudi Arabia,682,24111.01,6.063910689857014,9440000,no
+United Arab Emirates,Palm oil,151110+151190,2023,5,Singapore,Singapore,702,1711.37,0.4304089640915332,551647,no
+United Arab Emirates,Palm oil,151110+151190,2023,6,Turkey,Turkey,792,495.84,0.12470358879444295,1360000,no
+United Arab Emirates,Palm oil,151110+151190,2023,7,Ukraine,Ukraine,804,483.53,0.12160762804488746,391422,no
+United Arab Emirates,Palm oil,151110+151190,2023,8,India,India,356,298.7,0.07512294686370626,319725,no
+United Arab Emirates,Palm oil,151110+151190,2023,9,Spain,Spain,724,261.86,0.06585769958396424,226196,no
+United Arab Emirates,Palm oil,151110+151190,2023,10,Netherlands,Netherlands,528,138.78,0.034903122081503694,39941.8,no
+United Arab Emirates,Palm oil,151110+151190,2023,11,China,China,156,70.3,0.01768042572654352,74882.9,no
+United Arab Emirates,Palm oil,151110+151190,2023,12,Nigeria,Nigeria,566,44.01,0.011068499804056619,171335,no
+United Arab Emirates,Palm oil,151110+151190,2023,13,Mexico,Mexico,484,8.9,0.002238346926973504,3000,no
+United Arab Emirates,Palm oil,151110+151190,2023,14,Ghana,Ghana,288,8.75,0.0022006219787660854,22897.72,no
+United Arab Emirates,Palm oil,151110+151190,2023,15,Bahrain,Bahrain,048,6.24,0.001569357845428614,682,no
+United Arab Emirates,Palm oil,151110+151190,2023,16,Lebanon,Lebanon,422,5.27,0.0013254031803539737,2243.2,no
+United Arab Emirates,Palm oil,151110+151190,2023,17,Ethiopia,Ethiopia(excludes Eritrea),231,4.97,0.0012499532839391366,34080,no
+United Arab Emirates,Palm oil,151110+151190,2023,18,Israel,Israel,376,4.58,0.001151868418599848,2799,no
+United Arab Emirates,Palm oil,151110+151190,2023,19,Germany,Germany,276,4.23,0.0010638435394492046,629.76,no
+United Arab Emirates,Palm oil,151110+151190,2023,20,Somalia,Somalia,706,3.63,0.0009129437466195304,18000,no
+United Arab Emirates,Palm oil,151110+151190,2023,21,Japan,Japan,392,2.21,0.0005558142369226341,,yes
+United Arab Emirates,Palm oil,151110+151190,2023,22,Cameroon,Cameroon,120,1.24,0.0003118595718479938,1147.2,no
+United Arab Emirates,Palm oil,151110+151190,2023,23,United States,United States,840,0.47,0.00011820483771657828,20.42,no
+United Arab Emirates,Palm oil,151110+151190,2023,24,Syria,Syrian Arab Republic,760,0.25,0.000062874913679031,50,no
+United Arab Emirates,Palm oil,151110+151190,2023,25,Brazil,Brazil,076,0.12,0.000030179958565934887,207.9,no
+United Arab Emirates,Palm oil,151110+151190,2023,26,South Africa,South Africa,710,0.11,0.000027664962018773648,18,no
+United Arab Emirates,Palm oil,151110+151190,2023,27,Tunisia,Tunisia,788,0.05,0.000012574982735806201,6,no
+United Arab Emirates,Palm oil,151110+151190,2023,28,Kuwait,Kuwait,414,0.03,0.000007544989641483722,11,no
+United Arab Emirates,Palm oil,151110+151190,2023,29,United Kingdom,United Kingdom,826,0.02,0.0000050299930943224805,16.15,no
