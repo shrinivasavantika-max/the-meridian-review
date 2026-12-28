@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { search } from './content.js'
 
-export default function Search({ onCountry }) {
+export default function Search() {
   const [text, setText] = useState('')
   const [open, setOpen] = useState(false)
   const [at, setAt] = useState(0)
@@ -18,7 +18,7 @@ export default function Search({ onCountry }) {
   const choose = (x) => {
     if (!x) return
     setOpen(false); setText('')
-    if (x.iso) { onCountry(x.iso); input.current.blur() } else location.href = x.href
+    location.href = x.href
   }
   const key = (e) => {
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); setOpen(true); setAt((i) => (list.length ? (i + (e.key === 'ArrowDown' ? 1 : -1) + list.length) % list.length : 0)) }
@@ -34,7 +34,7 @@ export default function Search({ onCountry }) {
       {open && (
         <ul id="results" role="listbox" aria-label="Results">
           {list.map((x, i) => (
-            <li key={`${x.kind} ${x.name} ${x.href ?? x.iso}`} id={`r${i}`} role="option" aria-selected={i === at} onPointerDown={(e) => { e.preventDefault(); choose(x) }} onPointerMove={() => setAt(i)}>
+            <li key={`${x.kind} ${x.name} ${x.href}`} id={`r${i}`} role="option" aria-selected={i === at} onPointerDown={(e) => { e.preventDefault(); choose(x) }} onPointerMove={() => setAt(i)}>
               <b>{x.name}</b><span>{x.note}</span><i>{x.kind}</i>
             </li>
           ))}
