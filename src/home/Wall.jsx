@@ -49,7 +49,7 @@ export default function WallView({ ref, world, cells, open, sheet, panel, onDraw
   return (
     <div className="room">
       <canvas ref={canvas} className={ready ? 'in' : ''} role="img" aria-label="A wall of steel drawers that forms a map of the world. Each project is in its own drawer, and the list beside it opens the same drawers." />
-      {tip && <p className="tip" style={{ left: tip.x, top: tip.y }}>{says}</p>}
+      {tip && <p className={tip.x > innerWidth - 240 ? 'tip before' : 'tip'} style={{ left: tip.x, top: tip.y }}>{says}</p>}
     </div>
   )
 }

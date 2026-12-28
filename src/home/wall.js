@@ -174,9 +174,9 @@ export class Wall {
       lines = [words.slice(0, cut).join(' '), words.slice(cut).join(' ')]
     }
     x.fillStyle = '#0a0a0a'; x.textAlign = 'center'; x.textBaseline = 'middle'
-    let size = 200
+    let size = 182
     do x.font = `500 ${size}px "Newsreader Variable", Georgia, serif`; while (Math.max(...lines.map((l) => x.measureText(l).width)) > w - 90 && (size -= 6) > 60)
-    lines.forEach((l, i) => x.fillText(l, w / 2, 186 + (i - (lines.length - 1) / 2) * size * 0.8))
+    lines.forEach((l, i) => x.fillText(l, w / 2, 206 + (i - (lines.length - 1) / 2) * size * 0.8))
     const map = this.texture(c), m = new Mesh(new PlaneGeometry(W - 0.13, H - 0.13), new MeshLambertMaterial({ map, emissiveMap: map, emissive: '#fff', emissiveIntensity: 0.62, color: '#6e6e6e' }))
     m.matrixAutoUpdate = false; this.scene.add(m)
     return m
@@ -281,7 +281,11 @@ export class Wall {
       this.put(i, c, y, this.push[i] * (1 - this.slide[i]) + ease(this.slide[i]) * PULL - (1 - rise) * 1.6)
     }
     this.where.needsUpdate = true
-    this.cards.forEach((m, p) => { this.fronts.getMatrixAt(this.cells[p], m.matrix); m.matrix.multiply(new Matrix4().makeTranslation(0, 0, 0.01)); m.matrixWorldNeedsUpdate = true })
+    this.cards.forEach((m, p) => { this.fronts.getMatrixAt(this.cells[p], m.matrix); m.matrix.multiply(new Matrix4().makeTranslation(0, 0, 0.01)); m.matrixWorldNeedsUpdate = true
+      // A name behind the page's own text goes dark, so the two never clash.
+      const x = ((new Vector3().setFromMatrixPosition(m.matrix).project(this.camera).x + 1) / 2) * this.size.w, seen = this.size.left ? smoothstep(x, this.size.left + 20, this.size.left + 110) : 1
+      m.material.color.setScalar(0.156 * seen); m.material.emissiveIntensity = 0.62 * seen
+    })
 
     this.sheets.forEach((set, p) => {
       const cell = this.cells[p], out = this.slide[cell]
