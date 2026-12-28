@@ -1,5 +1,5 @@
 // What the home page says about each project, worked out from its dataset rather than typed in.
-import { countries, economies, products, selection, supplierOf, economy, product, own } from '../supply-signal/model.js'
+import { countries, economies, mapGroup, products, selection, supplierOf, economy, product, own } from '../supply-signal/model.js'
 import { projects } from '../shared/projects.js'
 import { pct1 } from '../shared/format.js'
 
@@ -12,6 +12,9 @@ const top = selection('uae', 'rice').suppliers[0]
 export const headline = {
   'supply-signal': { figure: pct1(top.share), text: `of ${own(economy('uae'))} imported ${product('rice').noun} came from ${top.name}.` },
 }
+
+/** Places to join to a project's drawer with lines. `weight` is a percentage and sets the thickness. */
+export const routes = { 'supply-signal': mapGroup('uae', 'rice').suppliers.filter((s) => s.share > 0.03).map((s) => ({ at: s.at, weight: s.share })) }
 
 /** A country's result goes to the import where it matters most. */
 function country(iso) {

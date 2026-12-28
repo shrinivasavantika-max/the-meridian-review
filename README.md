@@ -28,8 +28,8 @@ npm run dev
 
 1. Make a folder with its own `index.html`, like `supply-signal/`.
 2. Add that page to `input` in `vite.config.js`.
-3. Add an entry to `src/shared/projects.js`. That gives it a tab, a labelled drawer in the cabinet and search results.
-4. Optional: draw its sheets in `src/home/sheets.js` and add a headline result in `src/home/content.js`. Without these it gets plain titled sheets.
+3. Add an entry to `src/shared/projects.js`. That gives it a tab, a labelled drawer on the wall and search results. `place` is the longitude and latitude it is filed under. If that drawer is taken it gets the nearest free one.
+4. Optional: draw its sheets in `src/home/sheets.js` and add a headline result and route lines in `src/home/content.js`. Without these it gets plain titled sheets.
 
 ## Data
 

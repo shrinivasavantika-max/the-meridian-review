@@ -1,8 +1,8 @@
 import './sitebar.css'
 import { projects } from './projects.js'
 
-/** The tabs across the top of every page. `root` is the path back to the home page. */
-export default function SiteBar({ root, current, onHome, onAbout }) {
+/** The tabs across the top of every page. `root` is the path back to the home page, and `children` sit at the right. */
+export default function SiteBar({ root, current, onHome, onAbout, children }) {
   const inPage = (fn) => fn && ((e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); fn() })
   const tab = (id, name, href, onClick) => <a key={id} href={href} onClick={onClick} aria-current={current === id ? 'page' : undefined}>{name}</a>
   return (
@@ -13,6 +13,7 @@ export default function SiteBar({ root, current, onHome, onAbout }) {
         {projects.map((p) => tab(p.id, p.name, root + p.path))}
         {tab('about', 'About', `${root}#about`, inPage(onAbout))}
       </div>
+      {children}
     </nav>
   )
 }
