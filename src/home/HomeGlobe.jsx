@@ -56,8 +56,9 @@ function landDots(features, step) {
   return new Float32Array(dots)
 }
 
-/** A lit globe you can drag, over a much larger, fainter one that fills the page behind the text. Nothing on it links anywhere. */
-export default function HomeGlobe() {
+/** A lit globe you can drag, over a much larger, fainter one that fills the page behind the text. Nothing on it links anywhere.
+ *  `quiet` leaves only the faint one, held still, for pages of text. */
+export default function HomeGlobe({ quiet = false }) {
   const sky = useRef(null), spot = useRef(null)
 
   useEffect(() => {
@@ -117,7 +118,7 @@ export default function HomeGlobe() {
       g.beginPath(); GRID.forEach((l) => trace(l, x0, y0, size))
       g.strokeStyle = 'rgba(255,255,255,.075)'; g.lineWidth = 1; g.stroke()
       // Fainter behind the text, so that nothing competes with it.
-      const clear = w > 900 ? (px) => 0.2 + 0.8 * Math.min(1, Math.max(0, (px - w * 0.27) / (w * 0.18))) : () => 0.35
+      const clear = quiet ? (px) => 0.15 + 0.85 * Math.min(1, Math.max(0, (Math.abs(px - w / 2) - 340) / 260)) : w > 900 ? (px) => 0.2 + 0.8 * Math.min(1, Math.max(0, (px - w * 0.27) / (w * 0.18))) : () => 0.35
       land(fine, x0, y0, size, 1.5, (x, y, z, px) => 0.24 * Math.min(1, z * 1.6) * clear(px))
     }
 
@@ -170,7 +171,8 @@ export default function HomeGlobe() {
       if (!w || !r) return
       g.setTransform(ratio, 0, 0, ratio, 0, 0)
       g.clearRect(0, 0, w, h)
-      backdrop(); globe()
+      backdrop()
+      if (!quiet) globe()
     }
 
     function tick(now) {
@@ -185,11 +187,11 @@ export default function HomeGlobe() {
     }
 
     const resize = () => {
-      const all = canvas.getBoundingClientRect(), box = hold.getBoundingClientRect()
+      const all = canvas.getBoundingClientRect(), box = hold?.getBoundingClientRect()
       ratio = Math.min(devicePixelRatio || 1, 2)
       w = all.width; h = all.height
-      r = Math.min(box.width, box.height) * 0.43
-      cx = box.left - all.left + box.width / 2; cy = box.top - all.top + box.height / 2
+      if (box) { r = Math.min(box.width, box.height) * 0.43; cx = box.left - all.left + box.width / 2; cy = box.top - all.top + box.height / 2 }
+      else { r = Math.min(w * 0.4, 320); cx = w / 2; cy = 150 }
       canvas.width = w * ratio; canvas.height = h * ratio
       draw()
     }
@@ -206,10 +208,11 @@ export default function HomeGlobe() {
     const enter = (e) => { over = e.pointerType === 'mouse' }
     const leave = () => { over = false }
     const on = { pointerdown: down, pointermove: move, pointerup: up, pointercancel: up, pointerenter: enter, pointerleave: leave }
-    for (const [k, f] of Object.entries(on)) hold.addEventListener(k, f)
+    for (const [k, f] of Object.entries(on)) hold?.addEventListener(k, f)
 
     const ro = new ResizeObserver(resize)
-    ro.observe(canvas); ro.observe(hold)
+    ro.observe(canvas)
+    if (hold) ro.observe(hold)
     const io = new IntersectionObserver(([e]) => { seen = e.isIntersecting })
     io.observe(canvas)
     document.fonts?.ready.then(() => { if (!gone) draw() })
@@ -219,14 +222,15 @@ export default function HomeGlobe() {
       dots = landDots(shapes, 1.15); fine = landDots(shapes, 0.72)
       draw()
     }, (e) => console.info(e.message))
-    if (!calm) raf = requestAnimationFrame((t) => { before = t; tick(t) })
+    if (!calm && !quiet) raf = requestAnimationFrame((t) => { before = t; tick(t) })
 
     return () => {
       gone = true; cancelAnimationFrame(raf); ro.disconnect(); io.disconnect()
-      for (const [k, f] of Object.entries(on)) hold.removeEventListener(k, f)
+      for (const [k, f] of Object.entries(on)) hold?.removeEventListener(k, f)
     }
-  }, [])
+  }, [quiet])
 
+  if (quiet) return <canvas ref={sky} className="sky" aria-hidden="true" />
   return (
     <>
       <canvas ref={sky} className="sky" aria-hidden="true" />
