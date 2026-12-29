@@ -31,6 +31,11 @@ npm run dev
 3. Add an entry to `src/shared/projects.js`. That gives it a tab, a labelled drawer on the wall and search results. `place` is the longitude and latitude it is filed under. If that drawer is taken it gets the nearest free one.
 4. Optional: draw its sheets in `src/home/sheets.js` and add a headline result and route lines in `src/home/content.js`. Without these it gets plain titled sheets.
 
+## Add a research paper
+
+1. Put the PDF in `public/papers/`.
+2. Add an entry to the list in `src/shared/papers.js`. The comment at the top shows what goes in it.
+
 ## Data
 
 | File | What it is |
@@ -40,6 +45,6 @@ npm run dev
 | `data/source/hhi-as-written.csv` | The source file's own HHI table, used only as a cross-check |
 | `data/clean/suppliers-2023.csv` | Cleaned data with recalculated shares |
 
-`scripts/build-data.mjs` turns the first three into the last one and into the dataset the site reads. The source file does not name the database it came from.
+`scripts/build-data.mjs` turns the first three into the last one and into the dataset the site reads. The figures come from the World Bank's [World Integrated Trade Solution (WITS)](https://wits.worldbank.org/Default.aspx?lang=en).
 
 Country shapes are from [Natural Earth](https://www.naturalearthdata.com) through [world-atlas](https://github.com/topojson/world-atlas).

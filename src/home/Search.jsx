@@ -27,8 +27,8 @@ export default function Search() {
   }
   return (
     <div className="search">
-      <input ref={input} type="text" role="combobox" aria-label="Find a country, food or project" aria-expanded={open} aria-controls="results" aria-autocomplete="list" aria-activedescendant={open && list[at] ? `r${at}` : undefined}
-        placeholder="Find a country, food or project" autoComplete="off" spellCheck="false" value={text}
+      <input ref={input} type="text" role="combobox" aria-label="Find a project" aria-expanded={open} aria-controls="results" aria-autocomplete="list" aria-activedescendant={open && list[at] ? `r${at}` : undefined}
+        placeholder="Find a project" autoComplete="off" spellCheck="false" value={text}
         onChange={(e) => { setText(e.target.value); setAt(0); setOpen(true) }} onFocus={() => setOpen(true)} onBlur={() => setOpen(false)} onKeyDown={key} />
       <kbd aria-hidden="true">/</kbd>
       {open && (
@@ -38,7 +38,7 @@ export default function Search() {
               <b>{x.name}</b><span>{x.note}</span><i>{x.kind}</i>
             </li>
           ))}
-          {!list.length && <li className="nothing">Nothing matches “{text}”.</li>}
+          {!list.length && <li className="nothing">No project matches “{text}”.</li>}
         </ul>
       )}
     </div>
