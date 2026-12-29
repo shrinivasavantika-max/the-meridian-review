@@ -2,23 +2,28 @@ import { useEffect, useState } from 'react'
 import SiteBar from '../shared/SiteBar.jsx'
 import About from './About.jsx'
 import HomeGlobe from './HomeGlobe.jsx'
+import Papers from './Papers.jsx'
 import Search from './Search.jsx'
 
+// The pages that share this address, each at its own #name.
+const TITLES = { about: 'About', papers: 'Research Paper Repository' }
+const fromHash = () => (location.hash.slice(1) in TITLES ? location.hash.slice(1) : 'home')
+
 export default function Home() {
-  const [page, setPage] = useState(() => (location.hash === '#about' ? 'about' : 'home'))
+  const [page, setPage] = useState(fromHash)
 
   useEffect(() => {
-    const sync = () => setPage(location.hash === '#about' ? 'about' : 'home')
+    const sync = () => setPage(fromHash())
     addEventListener('popstate', sync)
     return () => removeEventListener('popstate', sync)
   }, [])
-  useEffect(() => { document.title = page === 'about' ? 'About | The Meridian Review' : 'The Meridian Review' }, [page])
-  const goTo = (to) => () => { if (to !== page) history.pushState(null, '', to === 'about' ? '#about' : location.pathname); setPage(to); scrollTo(0, 0) }
+  useEffect(() => { document.title = page === 'home' ? 'The Meridian Review' : `${TITLES[page]} | The Meridian Review` }, [page])
+  const goTo = (to) => () => { if (to !== page) history.pushState(null, '', to === 'home' ? location.pathname : `#${to}`); setPage(to); scrollTo(0, 0) }
 
   return (
-    <div className={page === 'about' ? 'hub reading' : 'hub'}>
-      <SiteBar root="./" current={page} onHome={goTo('home')} onAbout={goTo('about')}><Search /></SiteBar>
-      {page === 'about' ? <About /> : (
+    <div className={page === 'home' ? 'hub' : 'hub reading'}>
+      <SiteBar root="./" current={page} onHome={goTo('home')} onPapers={goTo('papers')} onAbout={goTo('about')}><Search /></SiteBar>
+      {page === 'about' ? <About /> : page === 'papers' ? <Papers /> : (
         <main>
           <div className="panel">
             <header>
